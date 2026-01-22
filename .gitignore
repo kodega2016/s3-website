@@ -1,0 +1,42 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+crash.log
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Local directories and files
+*.log
+*.bak
+*.swp
+*.tmp
+
+# macOS system files
+.DS_Store
+
+# IDE/editor folders
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Node/npm artifacts (if any static assets are built)
+node_modules/
+dist/
+build/
+
+# S3 website files (if generated locally)
+website/
+static/
+
+# Ignore backup files
+*~
